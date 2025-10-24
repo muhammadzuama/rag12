@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "question": "Orang tua pensiunan, berkas penghasilan yang dilampirkan apa?",
+    "answer": "Lampirkan slip dana pensiun atau surat keterangan pensiun dari instansi terkait."
+  },
+  {
+    "id": 2,
+    "question": "Jurusan SMA tidak ada di sistem verifikasi, pilih apa?",
+    "answer": "Pilih 'lain-lain' untuk jurusan, asalkan nama SMA, kota, dan provinsi sesuai."
+  },
+  {
+    "id": 3,
+    "question": "Orang tua tidak punya gaji kotor, bagaimana mengisinya?",
+    "answer": "Gaji kotor adalah penghasilan sebelum dipotong apa pun. Jika tidak tetap, rata-ratakan per bulan."
+  },
+  {
+    "id": 4,
+    "question": "Alamat tinggal diisi sesuai KK atau alamat sekarang?",
+    "answer": "Diisi alamat tempat tinggal sekarang, bukan sesuai KK."
+  },
+  {
+    "id": 5,
+    "question": "Nilai rapor diisi nilai pengetahuan saja atau rata-rata pengetahuan dan keterampilan?",
+    "answer": "Cukup nilai pengetahuan saja."
+  },
+  {
+    "id": 6,
+    "question": "Alamat tinggal saat kuliah belum punya kos, diisi apa?",
+    "answer": "Isi alamat rumah asal dulu."
+  },
+  {
+    "id": 7,
+    "question": "Minat ormawa wajib isi, tapi nanti boleh ganti?",
+    "answer": "Boleh. Itu hanya pendataan awal, bisa diubah nanti."
+  },
+  {
+    "id": 8,
+    "question": "Scan rapor cukup bagian nilai pengetahuan saja?",
+    "answer": "Iya, cukup bagian pengetahuan saja."
+  },
+  {
+    "id": 9,
+    "question": "Apakah ada format penamaan file berkas?",
+    "answer": "Tidak wajib, tapi usahakan namanya jelas, misal: 'rapor_semester1.pdf'."
+  },
+  {
+    "id": 10,
+    "question": "Biodata ekskul diisi ekskul SMA atau minat di kampus?",
+    "answer": "Bisa keduanya. Lebih baik sesuai minat di kampus, tapi ekskul SMA juga boleh."
+  },
+  {
+    "id": 11,
+    "question": "Ayah sudah meninggal, apakah biodata ayah tetap diisi?",
+    "answer": "Tetap diisi, kecuali kolom pekerjaan dan penghasilan."
+  },
+  {
+    "id": 12,
+    "question": "Verifikasi online sampai kapan?",
+    "answer": "Batas akhir verifikasi online termasuk rapor sampai 27 Maret 2025."
+  },
+  {
+    "id": 13,
+    "question": "Rapor harus sudah dilegalisir?",
+    "answer": "Untuk jalur SNBP, legalisir hanya diperlukan saat verifikasi UKT, bukan sekarang."
+  },
+  {
+    "id": 14,
+    "question": "Bukti pembayaran listrik (token) diunggah apa?",
+    "answer": "Unggah nota pembelian token terakhir atau kwitansi pembayaran bulanan."
+  },
+  {
+    "id": 15,
+    "question": "Verifikasi rapor sudah selesai, langkah selanjutnya?",
+    "answer": "Tunggu langkah selanjutnya dari panitia. Status 'selesai' berarti sudah lolos."
+  },
+  {
+    "id": 16,
+    "question": "Lembar rapor ekstrakurikuler perlu diunggah?",
+    "answer": "Tidak perlu. Cukup lembar nilai pengetahuan."
+  },
+  {
+    "id": 17,
+    "question": "Rapor ditolak 3 kali, padahal sudah lengkap. Kenapa?",
+    "answer": "Kemungkinan belum dilegalisir oleh sekolah. Pastikan ada stempel dan tanda tangan kepala sekolah."
+  },
+  {
+    "id": 18,
+    "question": "Status rumah atas nama kakek, tapi ditempati orang tua. Diisi apa?",
+    "answer": "Pilih 'milik orang tua' karena yang menempati adalah orang tua."
+  },
+  {
+    "id": 19,
+    "question": "Surat keterangan kelas 12 perlu pakai foto?",
+    "answer": "Biasanya iya, tapi kalau sekolah tidak menyediakan, unggah saja yang ada."
+  },
+  {
+    "id": 20,
+    "question": "Penghasilan orang tua tidak tetap (pensiunan swasta), bagaimana?",
+    "answer": "Minta surat keterangan penghasilan dari desa atau kelurahan."
+  },
+  {
+    "id": 21,
+    "question": "Surat keterangan penghasilan boleh dari desa?",
+    "answer": "Boleh, asal ditandatangani kepala desa dan ada stempel resmi."
+  },
+  {
+    "id": 22,
+    "question": "Slip gaji dari desa boleh?",
+    "answer": "Boleh, jika pekerjaan orang tua tidak menghasilkan slip resmi."
+  },
+  {
+    "id": 23,
+    "question": "Foto rumah tampak depan harus sekeluarga?",
+    "answer": "Diusahakan lengkap, tapi kalau tidak memungkinkan (misal ayah merantau), cukup yang ada di rumah."
+  },
+  {
+    "id": 24,
+    "question": "Belakang rumah tertutup, bagaimana foto tampak belakang?",
+    "answer": "Foto dari dalam rumah, misalnya dari dapur ke arah luar."
+  },
+  {
+    "id": 25,
+    "question": "Total pulsa per bulan termasuk kuota internet?",
+    "answer": "Iya, termasuk semua pengeluaran pulsa dan kuota internet per bulan."
+  },
+  {
+    "id": 26,
+    "question": "Total listrik per bulan dalam satuan apa?",
+    "answer": "Dalam rupiah, bukan VA atau kWh."
+  },
+  {
+    "id": 27,
+    "question": "Pekerjaan ayah wiraswasta, bagaimana mengisi gaji kotor dan bersih?",
+    "answer": "Gaji kotor = pendapatan sebelum potongan. Gaji bersih = setelah potongan. Rata-ratakan per bulan jika tidak tetap."
+  },
+  {
+    "id": 28,
+    "question": "Surat keterangan penghasilan boleh diketik?",
+    "answer": "Boleh. Bisa diketik atau tulis tangan, yang penting jelas dan distempel."
+  },
+  {
+    "id": 29,
+    "question": "Pas foto KTM boleh pakai jas almamater SMA?",
+    "answer": "Tidak. Harus pakai kemeja putih polos dan background sesuai ketentuan (biasanya merah)."
+  },
+  {
+    "id": 30,
+    "question": "Foto rumah tidak full karena jalan ramai, boleh?",
+    "answer": "Boleh, asal rumah terlihat jelas. Diusahakan maksimal, tapi kalau tidak bisa, tetap unggah."
+  },
+  {
+    "id": 31,
+    "question": "KK sudah pecah, foto keluarga pakai siapa?",
+    "answer": "Foto bersama anggota keluarga yang masih satu KK denganmu."
+  },
+  {
+    "id": 32,
+    "question": "Wiraswasta serabutan, tidak punya slip gaji. Bagaimana?",
+    "answer": "Gunakan surat keterangan penghasilan dari desa/kelurahan dengan format resmi kampus."
+  },
+  {
+    "id": 33,
+    "question": "Lupa sinkronisasi KIP-K saat daftar SNBP, bisa dapat KIP-K?",
+    "answer": "Tidak bisa. Pendaftaran KIP-K harus dilakukan sebelum atau saat pendaftaran SNBP/SNBT."
+  },
+  {
+    "id": 34,
+    "question": "Mapel pilihan di SMA masuk kategori mapel keahlian?",
+    "answer": "Kalau di web hanya ada satu kolom kosong untuk mapel keahlian, masukkan di situ."
+  },
+  {
+    "id": 35,
+    "question": "Setelah upload berkas, apakah langsung klik 'selesai'?",
+    "answer": "Iya, klik 'selesai' dulu. Nanti kalau ada revisi, akan dihubungi."
+  },
+  {
+    "id": 36,
+    "question": "Foto berkas boleh pakai filter?",
+    "answer": "Boleh, asal teksnya jelas terbaca."
+  },
+  {
+    "id": 37,
+    "question": "Tidak punya kendaraan, apakah perlu surat keterangan?",
+    "answer": "Iya, minta surat keterangan 'tidak memiliki kendaraan' dari desa/kelurahan."
+  },
+  {
+    "id": 38,
+    "question": "Tidak punya PBB, apakah perlu surat keterangan?",
+    "answer": "Iya, lampirkan surat keterangan 'tidak memiliki PBB' dari desa/kelurahan."
+  },
+  {
+    "id": 39,
+    "question": "Di Bali tidak ada RT/RW, pakai apa?",
+    "answer": "Gunakan surat dari banjar atau kelurahan setempat. Intinya: dari otoritas desa setempat."
+  },
+  {
+    "id": 40,
+    "question": "Surat keterangan boleh ditulis tangan?",
+    "answer": "Boleh. Yang penting ada kop, stempel, dan tanda tangan resmi."
+  },
+  {
+    "id": 41,
+    "question": "STNK jadi pengganti slip pajak kendaraan?",
+    "answer": "Iya, foto STNK saja cukup karena di situ tercantum nominal pajak tahunan."
+  },
+  {
+    "id": 42,
+    "question": "Motor second, nama di STNK bukan ayah. Bagaimana?",
+    "answer": "Unggah STNK yang ada. Isi data sesuai nama di STNK."
+  },
+  {
+    "id": 43,
+    "question": "Ada 2 motor, tapi 1 STNK hilang. Diunggah apa?",
+    "answer": "Unggah 1 STNK yang ada saja."
+  },
+  {
+    "id": 44,
+    "question": "Kop surat dari desa, perlu tanda tangan RT/RW?",
+    "answer": "Tidak perlu. Cukup tanda tangan kepala desa dan stempel desa."
+  },
+  {
+    "id": 45,
+    "question": "Pengeluaran lain contohnya apa?",
+    "answer": "Misal: biaya sekolah adik/kakak, cicilan, atau tagihan rutin lainnya."
+  },
+  {
+    "id": 46,
+    "question": "Penghasilan dari kebun (tidak rutin), dimasukkan?",
+    "answer": "Boleh. Rata-ratakan total pendapatan per tahun, lalu bagi 12 untuk per bulan."
+  },
+  {
+    "id": 47,
+    "question": "Format surat dari kampus, tapi RT tidak punya kop. Bagaimana?",
+    "answer": "Gunakan kop kelurahan/desa. Sesuaikan tanda tangan dan stempel dengan kop yang dipakai."
+  },
+  {
+    "id": 48,
+    "question": "Kuitansi sewa rumah boleh jadi bukti?",
+    "answer": "Boleh, lampirkan kuitansi pembayaran sewa bulanan."
+  },
+  {
+    "id": 49,
+    "question": "Tanda tangan RT/RW perlu stempel?",
+    "answer": "Diupayakan ada stempel sebagai validasi, tapi kalau benar-benar tidak ada, tetap unggah."
+  },
+  {
+    "id": 50,
+    "question": "Tidak punya kendaraan, kolom 'total slip pajak kendaraan' diisi apa?",
+    "answer": "Tetap isi sesuai STNK (meski tidak bayar, biasanya ada nominal pajak dasar)."
+  },
+  {
+    "id": 51,
+    "question": "Tanah warisan belum bersertifikat, bagaimana?",
+    "answer": "Koordinasi dengan desa. Siapkan bukti pembayaran PBB meski sertifikat belum ada."
+  },
+  {
+    "id": 52,
+    "question": "Ada penunggakan PBB, tidak punya bukti bayar. Bagaimana?",
+    "answer": "Hubungi kantor desa untuk koordinasi. Siapkan dana jika perlu bayar tunggakan."
+  },
+  {
+    "id": 53,
+    "question": "Unggah berkas gagal, padahal file sudah benar. Kenapa?",
+    "answer": "Cek ukuran file (maks ~400 KB) dan format (PDF/JPG). Coba simpan di penyimpanan internal, bukan cloud."
+  },
+  {
+    "id": 54,
+    "question": "Setelah upload, tampilan tetap kosong. Apa sudah masuk?",
+    "answer": "Coba klik ikon dokumen. Jika muncul file yang diunggah, berarti sudah masuk."
+  },
+  {
+    "id": 55,
+    "question": "Berkas sudah lengkap tapi diminta perbaikan. Salah di mana?",
+    "answer": "Biasanya data di form tidak sesuai dengan dokumen yang diunggah. Cek angka, nama, dan format."
+  },
+  {
+    "id": 56,
+    "question": "Foto rumah pakai aplikasi timestamp camera ditolak. Kenapa?",
+    "answer": "Pastikan aplikasi menampilkan lokasi, tanggal, dan waktu dengan jelas. Coba aplikasi lain jika perlu."
+  },
+  {
+    "id": 57,
+    "question": "Data orang tua salah setelah diverifikasi, bisa diubah?",
+    "answer": "Jika sudah diverifikasi, hubungi panitia via pengaduan resmi (UC3)."
+  },
+  {
+    "id": 58,
+    "question": "Pembayaran UKT lewat Livin Mandiri bisa?",
+    "answer": "Bisa, pilih metode Virtual Account Mandiri. Bukti screenshot diterima."
+  },
+  {
+    "id": 59,
+    "question": "Pasfoto boleh pakai kacamata?",
+    "answer": "Sebaiknya tidak, agar wajah terlihat jelas tanpa pantulan atau halangan."
+  },
+  {
+    "id": 60,
+    "question": "Almamater diambil di kampus atau dikirim?",
+    "answer": "Diambil di kampus. Tunggu pengumuman jadwal pengambilan."
+  },
+  {
+    "id": 61,
+    "question": "Surat bebas buta warna wajib untuk Sistem Informasi?",
+    "answer": "Tidak wajib. Hanya untuk Teknologi Informasi."
+  },
+  {
+    "id": 62,
+    "question": "Surat bebas buta warna boleh dari puskesmas?",
+    "answer": "Tidak. Harus dari dokter spesialis mata, UMC Unej, atau RSGM Unej."
+  },
+  {
+    "id": 63,
+    "question": "Pelamar KIP-K, kapan bayar UKT?",
+    "answer": "Pembayaran UKT ditangguhkan sampai pengumuman penerima KIP-K."
+  },
+  {
+    "id": 64,
+    "question": "Data orang tua bisa diedit setelah disimpan?",
+    "answer": "Bisa, selama belum diverifikasi. Setelah diverifikasi, butuh pengaduan resmi."
+  },
+  {
+    "id": 65,
+    "question": "Surat dari RT tidak ada nomor surat. Apa boleh?",
+    "answer": "Lebih aman minta ke desa yang biasanya punya nomor surat resmi."
+  },
+  {
+    "id": 66,
+    "question": "Listrik token, bukti pembayaran hilang. Bagaimana?",
+    "answer": "Gunakan bukti pembelian token terbaru yang masih ada."
+  },
+  {
+    "id": 67,
+    "question": "Ibu sudah pensiun, penghasilan diisi 0?",
+    "answer": "Tidak. Isi dengan nilai dana pensiun per bulan, meski kecil."
+  },
+  {
+    "id": 68,
+    "question": "Ayah meninggal, NIK ayah diisi apa?",
+    "answer": "Tetap isi NIK ayah sesuai KK atau akta kematian."
+  },
+  {
+    "id": 69,
+    "question": "Ibu tidak punya email, diisi apa?",
+    "answer": "Gunakan emailmu yang lain atau buat email baru khusus untuk ini."
+  },
+  {
+    "id": 70,
+    "question": "Anak sudah menikah dan pisah KK, dihitung dalam jumlah saudara?",
+    "answer": "Tetap dihitung sebagai saudara kandung."
+  },
+  {
+    "id": 71,
+    "question": "Pasfoto latar merah, pakai jas almamater?",
+    "answer": "Tidak. Cukup kemeja putih polos, latar merah, tanpa jas."
+  },
+  {
+    "id": 72,
+    "question": "Username dan password tidak masuk email. Kenapa?",
+    "answer": "Cek folder spam/promosi. Jika tidak ada, hubungi panitia."
+  },
+  {
+    "id": 73,
+    "question": "Sekolah baru keluarkan SKL tanggal 6 Mei, bagaimana?",
+    "answer": "Sementara unggah surat keterangan siswa kelas XII dulu. SKL bisa diunggah nanti."
+  },
+  {
+    "id": 74,
+    "question": "BPJS tidak dipindah ke Jember, apakah perlu discan?",
+    "answer": "Tetap scan kartu BPJS-mu, meski tidak dipindah."
+  },
+  {
+    "id": 75,
+    "question": "Ospek wajib?",
+    "answer": "Ya, wajib diikuti oleh seluruh mahasiswa baru."
+  },
+  {
+    "id": 76,
+    "question": "Pendidikan orang tua D4, diisi diploma atau sarjana?",
+    "answer": "Diisi 'Diploma' atau 'D4', sesuai pilihan yang tersedia di form."
+  },
+  {
+    "id": 77,
+    "question": "Ospek kapan?",
+    "answer": "Biasanya Agustus. Tunggu pengumuman resmi dari kampus."
+  },
+  {
+    "id": 78,
+    "question": "Jurusan SMK tidak ada di daftar, pilih apa?",
+    "answer": "Pilih 'lain-lain' atau jurusan terdekat yang relevan."
+  },
+  {
+    "id": 79,
+    "question": "Surat keterangan tidak punya kendaraan perlu?",
+    "answer": "Perlu, jika memang tidak memiliki kendaraan bermotor."
+  },
+  {
+    "id": 80,
+    "question": "Surat keterangan tidak punya PBB perlu?",
+    "answer": "Perlu, jika memang tidak memiliki PBB."
+  },
+  {
+    "id": 81,
+    "question": "UKT sudah keluar, langkah selanjutnya?",
+    "answer": "Cetak tagihan UKT, lalu lakukan pembayaran sesuai metode yang dipilih."
+  },
+  {
+    "id": 82,
+    "question": "Jumlah tanggungan diisi siapa saja?",
+    "answer": "Hanya anak yang masih ditanggung (belum bekerja). Orang tua tidak dihitung."
+  },
+  {
+    "id": 83,
+    "question": "Salah input data STNK, apakah akan diberi tahu?",
+    "answer": "Iya, petugas akan memberi catatan revisi. Pantau web secara berkala."
+  },
+  {
+    "id": 84,
+    "question": "Pas foto ukuran 3x4 boleh untuk KTM?",
+    "answer": "Tidak. Harus sesuai ukuran yang diminta (biasanya 4x6 atau sesuai template)."
+  },
+  {
+    "id": 85,
+    "question": "Keringanan UKT bisa diajukan sekarang?",
+    "answer": "Tidak. Pengajuan keringanan UKT baru bisa dilakukan mulai semester 2."
+  },
+  {
+    "id": 86,
+    "question": "Tidak bisa login ke web verifikasi, bagaimana?",
+    "answer": "Coba dari perangkat/browser lain, atau akses via link resmi di email/pengumuman."
+  },
+  {
+    "id": 87,
+    "question": "NIM untuk pembayaran UKT dapat dari mana?",
+    "answer": "NIM diberikan setelah daftar ulang selesai. Untuk pembayaran awal, ikuti petunjuk di web."
+  },
+  {
+    "id": 88,
+    "question": "Pembayaran UKT lewat teller bank, perlu cetak tagihan?",
+    "answer": "Iya, bawa cetak tagihan ke bank. Teller akan membantu prosesnya."
+  },
+  {
+    "id": 89,
+    "question": "Pembayaran UKT via virtual account perlu cetak?",
+    "answer": "Tidak perlu cetak. Cukup screenshot bukti pembayaran sebagai arsip."
+  },
+  {
+    "id": 90,
+    "question": "Batas akhir pembayaran UKT kapan?",
+    "answer": "Sesuai jadwal resmi, biasanya 30 April. Cek pengumuman kampus untuk pastinya."
+  },
+  {
+    "id": 91,
+    "question": "UKT dan SPI bisa dicicil?",
+    "answer": "UKT bisa dicicil mulai semester 2. SPI harus dibayar lunas di awal."
+  },
+  {
+    "id": 92,
+    "question": "Ukuran file maksimal berapa?",
+    "answer": "Maksimal sekitar 400 KB per file. Kompres jika terlalu besar."
+  },
+  {
+    "id": 93,
+    "question": "Sepatu ospek harus pantofel?",
+    "answer": "Tidak harus. Yang penting dominan hitam, rapi, dan sopan."
+  },
+  {
+    "id": 94,
+    "question": "Kaos kaki ospek harus putih semua?",
+    "answer": "Bagian yang terlihat (di atas mata kaki) harus putih. Bawahnya boleh warna lain."
+  },
+  {
+    "id": 95,
+    "question": "Tumbler wajib 750 ml?",
+    "answer": "Kapasitas bebas sekarang, tapi disarankan minimal 600 ml agar cukup sepanjang hari."
+  },
+  {
+    "id": 96,
+    "question": "Bekal ospek boleh nasi bungkus?",
+    "answer": "Tidak. Harus dalam kotak bekal yang tertutup."
+  },
+  {
+    "id": 97,
+    "question": "Rok ospek boleh model plisket?",
+    "answer": "Disarankan rok hitam formal polos, tidak ketat, dan tidak bermodel (misal plisket)."
+  },
+  {
+    "id": 98,
+    "question": "Sabuk ospek harus hitam polos?",
+    "answer": "Iya, wajib sabuk hitam polos."
+  },
+  {
+    "id": 99,
+    "question": "Kemeja putih ospek harus ada saku?",
+    "answer": "Tidak wajib. Yang penting kemeja putih polos, berkerah, lengan panjang."
+  },
+  {
+    "id": 100,
+    "question": "Pita ospek dibawa sendiri atau disediakan?",
+    "answer": "Disediakan oleh panitia. Tidak perlu bawa sendiri."
+  }
+]
